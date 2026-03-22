@@ -1,2 +1,2 @@
 # tdeneme
-tua astro hackathon hazırlık çalışmaları
+deneme içindir
